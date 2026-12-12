@@ -48,7 +48,7 @@
 
 
 set -euo pipefail
-
+echo "env"
 TRAMPOLINE_VERSION="2.0.4"
 
 if command -v tput >/dev/null && [[ -n "${TERM:-}" ]]; then
